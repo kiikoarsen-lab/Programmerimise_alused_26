@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>7b4f2c8c-9271-4fd4-8ddd-a6c575abb921</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>Töö 2.5 Antud vigase koodi parandamine .py</StartupFile>
+    <StartupFile>Töö_3_1.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -23,10 +23,12 @@
   <ItemGroup>
     <Compile Include="Programmerimise_alused_26.py" />
     <Compile Include="Teeema2.py" />
+    <Compile Include="Teema_3.py" />
     <Compile Include="Too_1_1.py" />
     <Compile Include="Too_1_3.py" />
     <Compile Include="Töö 2.5 Antud vigase koodi parandamine .py" />
     <Compile Include="Töö_2_1.py" />
+    <Compile Include="Töö_3_1.py" />
   </ItemGroup>
   <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
   <!-- Uncomment the CoreCompile target to enable the Build command in
