@@ -100,3 +100,4 @@ except ValueError:
 +ACM- mis on K-ga jaguvad vahemikust +AFs-A, B+AF0-.
             
 
+da
