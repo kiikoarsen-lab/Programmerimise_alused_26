@@ -98,5 +98,5 @@ except ValueError:
     print(+ACI-Palun sisestage t+AOQ-isarv.+ACI-)
 +ACM- 7+/g8- V+AOQ-ljastada ekraanile arvud,
 +ACM- mis on K-ga jaguvad vahemikust +AFs-A, B+AF0-.
-            d
+            
 
