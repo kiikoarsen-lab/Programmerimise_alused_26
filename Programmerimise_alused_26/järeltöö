@@ -1,0 +1,81 @@
+while True:
+    print()
+    print("Vali programm:")
+    print("1 - Suurim ja vähim arv")
+    print("2 - Valuutavahetus")
+    print("3 - Jõusaali kuutasu")
+    print("4 - Välju")
+
+    valik = input("Sisesta valik (1-4) => ")
+
+    if valik == "1":
+        print("Suurim ja vähim arv")
+
+        try:
+            a = float(input("Sisesta 1. arv ="))  # float, sest input annab stringi
+            b = float(input("Sisesta 2. arv = "))
+            c = float(input("Sisesta 3. arv = "))
+
+            if a >= b and a >= c:  # and, mitte o
+                print("Suurim on", a)
+            elif b >= a and b >= c:  # ==, mitte =
+                print("Suurim on", b)
+            else:
+                print("Suurim on", c)
+
+            if a <= b and a <= c:  # <=, mitte =<
+                print("Vähim on", a)
+            elif b <= a and b <= c:
+                print("Vähim on", b)
+            else:
+                print("Vähim on", c)
+
+        except ValueError:  # try-except püüab sisestusvea
+            print("Vigane sisend")
+
+    elif valik == "2":
+        print("Valuutavahetus")
+
+        try:
+            summa = float(input("Sisesta summa eurodes = "))
+
+            if summa <= 0:
+                print("Summa peab olema suurem kui 0")
+            else:
+                valuuta = input("Sisesta valuuta (USD/GBP) = ").lower()  # .lower() teeb väiketähed
+
+                if valuuta == "usd":  # and asemel kontrollime ainult ühte tingimust
+                    print("Saad", round(summa * 1.08, 2), "USD")  # * ilma \ märgita
+                elif valuuta == "gbp":  # ==, mitte =
+                    print("Saad", round(summa * 0.85, 2), "GBP")
+                else:
+                    print("Tundmatu valuuta")
+
+        except ValueError:
+            print("Vigane sisend")
+
+    elif valik == "3":
+        print("Jõusaali kuutasu")
+
+        try:
+            vanus = int(input("Sisesta vanus => "))
+            tudeng = input("Kas oled tudeng (jah/ei)? = ").lower()
+
+            if vanus < 16:  # <, mitte =<
+                print("Alla 16-aastased jõusaali ei pääse")
+            elif vanus >= 65:  # pensionäri kontroll enne tudengi kontrolli
+                print("Kuutasu: 20 €")
+            elif tudeng == "jah":  # else if asemel elif
+                print("Kuutasu: 25 €")
+            else:  # else lõpus peab olema :
+                print("Kuutasu: 40 €")
+
+        except ValueError:
+            print("Vigane sisend")
+
+    elif valik == "4":
+        print("Programmi lõpetamine")
+        break  # lõpetab while tsükli
+
+    else:
+        print("Vigane valik")
