@@ -4,6 +4,7 @@ while True:
     print("2.ülesanne 1.2")
     print("3.ülesanne 1.3")
     print("4.ülesanne 1.4")
+    print("5.ülesanne 1.5")
     print("5 Klassitöö 1")
     print("6 Klassitöö 2")
     print("7 Klassitöö 3")
@@ -137,6 +138,13 @@ while True:
         index = arvus.index(suurim)
         arvus[index] = tulemus
         print(arvus)
+    elif valik == "5":
+        #Ül 1.5
+        import random
+        vastused = ["Jah, kindlasti!", "Jah!", "Võib-olla!", "Ei!"]
+        kusimus = input("Esita oma küsimus: ")
+        vastus = random.choice(vastused)
+        print(vastus)
     else:
         print("Vale valik")
          
