@@ -2,7 +2,6 @@
 # Loo list ['piim', 'leib', 'või']. 
 # Lisa lõppu juust, algusesse munad, eemalda või.
 # Sorteeri tähestiku järgi ja väljasta iga toode eraldi real numbriga.
-from tkinter.tix import Tree
 
 
 tooted = ["piim", 'leib', 'või']
@@ -79,3 +78,5 @@ for arv in arvud:
         paarisarvud.append(arv)
     else:
         paaritud_arvud.append(arv)
+
+

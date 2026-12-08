@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>7b4f2c8c-9271-4fd4-8ddd-a6c575abb921</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>Teema_4.py</StartupFile>
+    <StartupFile>Töö_4_1.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -32,6 +32,7 @@
     <Compile Include="Töö_3.py" />
     <Compile Include="Töö_3_1.py" />
     <Compile Include="Töö_3_3.py" />
+    <Compile Include="Töö_4_1.py" />
   </ItemGroup>
   <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
   <!-- Uncomment the CoreCompile target to enable the Build command in
