@@ -19,7 +19,7 @@ def arithmetic(a: float, b: float, tehe: str) -> float | str:
 #1.2
 def square(side: float) -> float:
     """
-    Funktsioon arvutab ruudu külje pikkuse põhjal ümbermõõdu, pindala ja diagonaali.
+    Funktsioon arvutab ruudu külje pikkuse põhjal ümbermõdu, pindala ja diagonaali.
     side: float, ruudu külje pikkus
     """
     umbermoot = 4 * side
