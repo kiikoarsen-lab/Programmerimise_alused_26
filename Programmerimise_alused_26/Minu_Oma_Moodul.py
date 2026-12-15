@@ -71,3 +71,17 @@ def faktoriaal(n: int) -> int:
             return
         print(n)
         loenda(n-1)
+
+
+
+        def arithmetic(a, b, tehe):
+    if tehe == "+":
+        return a + b
+    elif tehe == "-":
+        return a - b
+    elif tehe == "*":
+        return a * b
+    elif tehe == "/":
+        return a / b
+    else:
+        return "Tundmatu tehe"
