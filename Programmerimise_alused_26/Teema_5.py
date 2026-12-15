@@ -46,3 +46,4 @@ N=faktoriaal(6)
 print(N)
 
 print(loenda(10))
+öög
