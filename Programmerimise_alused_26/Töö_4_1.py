@@ -137,7 +137,7 @@ while True:
         tulemus = suurim / len(arvus)
         index = arvus.index(suurim)
         arvus[index] = tulemus
-        print(arvus)
+        print(arvus) 
     elif valik == "5":
         #Ül 1.5
         import random
@@ -147,4 +147,5 @@ while True:
         print(vastus)
     else:
         print("Vale valik")
+
          
